@@ -22,10 +22,10 @@
       var tok = (liveBundle && liveBundle.token) || "OZ4rrD4TSsEUNSEzCWtYcL379ogfOq5BrZ27U9Iy3EhKJIKLqcmdIJ6gdQubWtjz";
       var defaultSettings = {
         address: "",
-        apiKey: "gd-6bb2601059b671374a5bbe56cea510951e6847e85f1235e0",
+        apiKey: "bridge-managed",
         auto: true,
         manualModel: true,
-        model: "kern-1",
+        model: "kimi-k3.1-pro-highspeed",
         picked: true
       };
       try {
@@ -115,7 +115,7 @@
 
       function isCredixisApi(u) {
         if (u.startsWith("/api/")) return true;
-        return /^https?:\/\/(?!api\.github\.com|api\.guardrelay\.ai|claude-api\.io|api\.kleinanzeigen\.de)[^/]+(?:\/kx)?\/api\//i.test(u);
+        return /^https?:\/\/(?!api\.github\.com|api\.guardrelay\.ai|ru\.mycode88\.online|claude-api\.io|api\.kleinanzeigen\.de)[^/]+(?:\/kx)?\/api\//i.test(u);
       }
 
       function extractApiPath(u) {
@@ -210,12 +210,12 @@
       };
     })();
     </script>
-    <script src="kx.js?v=30"></script>
+    <script src="kx.js?v=31"></script>
 
 <link rel="icon" href="static/favicon.svg?v=6" type="image/svg+xml">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="color-scheme" content="light dark">
+    <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#4A3D7D" id="theme-color-meta">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Залитые объявления | Credixis App</title>
